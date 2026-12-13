@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090a10">
+<meta name="description" content="Mahfuz Gaming Hub — Mahfuz vai yt-এর gaming world. Videos, live streams, tournaments and support.">
+<title>Mahfuz Gaming Hub | Mahfuz vai yt</title>
+<style>
+:root{--bg:#090a10;--panel:#12141e;--panel2:#191c29;--text:#f5f6fb;--muted:#a5a9b8;--red:#ff3158;--orange:#ff7048;--line:#292c3a}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:radial-gradient(ellipse at 85% 5%,#391326 0,transparent 30%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif}a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:#090a10ed;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:950;letter-spacing:.5px;font-size:19px}.brand b{color:var(--red)}.navlinks{display:flex;gap:20px;color:#c4c6d0;font-size:14px}.navlinks a:hover{color:var(--red)}.nav-cta{background:var(--red);color:white;padding:10px 14px;border-radius:9px;font-weight:800}.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:8px;padding:8px 11px;font-size:18px}
+.hero{min-height:550px;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:38px;padding:62px 0 50px}.eyebrow{color:#ff8297;font-size:12px;font-weight:900;letter-spacing:2.5px}.hero h1{font-size:clamp(43px,7vw,76px);line-height:1;letter-spacing:-2.5px;margin:17px 0}.hero h1 span{color:var(--red)}.hero p{color:var(--muted);font-size:17px;line-height:1.85;max-width:570px}.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 18px;border-radius:10px;font-weight:850;transition:.2s}.btn:hover{transform:translateY(-3px)}.primary{background:linear-gradient(100deg,var(--red),var(--orange));color:white;box-shadow:0 10px 30px #ff315833}.outline{border:1px solid #45495a;background:#ffffff08}.hero-art{min-height:330px;border:1px solid #4a293b;border-radius:25px;background:linear-gradient(145deg,#2c1424,#171b2c 58%,#10121d);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 25px 75px #0008}.hero-art:before,.hero-art:after{content:"";position:absolute;width:250px;height:250px;border:1px solid #ffffff20;border-radius:50%}.hero-art:after{width:340px;height:340px}.gamepad{font-size:clamp(100px,16vw,150px);filter:drop-shadow(0 15px 25px #0009);z-index:1}.art-caption{position:absolute;bottom:22px;z-index:2;font-size:12px;font-weight:900;letter-spacing:4px;color:#ffd9e1}
+section{padding:42px 0}.section-title{font-size:29px;margin:0}.section-sub{color:var(--muted);margin:7px 0 22px;line-height:1.7}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(155deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:17px;overflow:hidden}.visual{height:145px;display:grid;place-items:center;font-size:48px;background:radial-gradient(circle at 50% 35%,#71354b,#1c1b2d 70%)}.card:nth-child(2) .visual{background:radial-gradient(circle at 50% 35%,#5a426f,#1c1b2d 70%)}.card:nth-child(3) .visual{background:radial-gradient(circle at 50% 35%,#285e66,#17232e 70%)}.card-body{padding:17px}.card h3{margin:0 0 8px;font-size:17px}.card p{color:var(--muted);font-size:14px;line-height:1.7;margin:0}.small-link{display:inline-block;color:#ff8198;font-size:13px;font-weight:850;margin-top:13px}
+.banner{border:1px solid #573044;border-radius:20px;padding:27px;background:linear-gradient(105deg,#321525,#1b1b2c);display:flex;justify-content:space-between;align-items:center;gap:20px}.banner h2{margin:0;font-size:25px}.banner p{color:var(--muted);margin:8px 0 0;line-height:1.7}.socials{display:flex;gap:12px;flex-wrap:wrap}.social{border:1px solid var(--line);background:#ffffff08;padding:13px 16px;border-radius:11px;color:#e6e7ed;font-weight:750}.social:hover{border-color:var(--red);color:#ff8ba0}.support{display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px;border:1px solid #4c2b3a;border-radius:18px;padding:25px;background:#17131d}.support p{color:var(--muted);line-height:1.7;margin:8px 0 0}.support-btn{white-space:nowrap;background:#229ed9;color:white;padding:13px 17px;border-radius:10px;font-weight:900}
+footer{border-top:1px solid var(--line);margin-top:35px;padding:25px 0;text-align:center;color:var(--muted);font-size:13px;line-height:1.8}
+@media(max-width:780px){.hero{grid-template-columns:1fr;padding-top:48px}.hero-art{min-height:240px}.grid{grid-template-columns:1fr}.navlinks{display:none;position:absolute;top:70px;left:0;right:0;background:#10121c;padding:18px 4%;border-bottom:1px solid var(--line);flex-direction:column}.navlinks.open{display:flex}.menu{display:block}.nav-cta{display:none}.banner{align-items:flex-start;flex-direction:column}.support{grid-template-columns:1fr}.support-btn{justify-self:start}}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+  <a class="brand" href="#home">MAHFUZ <b>GAMING HUB</b></a>
+  <button class="menu" id="menuBtn" aria-label="মেনু খুলুন">☰</button>
+  <nav class="navlinks" id="navLinks"><a href="#home">হোম</a><a href="#games">Games</a><a href="#videos">Videos</a><a href="#tournaments">Tournaments</a><a href="#about">About</a><a href="#support">Support</a></nav>
+  <a class="nav-cta" href="https://youtube.com/@mahfuzvaiyt0292?si=5QDyTgObi5yFPGgs" target="_blank" rel="noopener">SUBSCRIBE ↗</a>
+</div></header>
+<main class="container">
+  <section class="hero" id="home">
+    <div>
+      <div class="eyebrow">✦ OFFICIAL GAMING WEBSITE</div>
+      <h1>WELCOME TO<br><span>MAHFUZ GAMING HUB</span></h1>
+      <p>স্বাগতম আমার Gaming World-এ! এখানে পাবে গেমিং ভিডিও, মজার মুহূর্ত, লাইভ স্ট্রিম আপডেট এবং নতুন Gaming News। পাশে থেকো, একসঙ্গে Gaming-এর আনন্দ উপভোগ করি!</p>
+      <div class="btns"><a class="btn primary" href="https://youtube.com/@mahfuzvaiyt0292?si=5QDyTgObi5yFPGgs" target="_blank" rel="noopener">▶ YouTube Channel</a><a class="btn outline" href="#videos">Explore Website ↓</a></div>
+    </div>
+    <div class="hero-art"><div class="gamepad">🎮</div><div class="art-caption">PLAY • WATCH • REPEAT</div></div>
+  </section>
+
+  <section id="games"><h2 class="section-title">🎮 Games Zone</h2><p class="section-sub">তোমার পছন্দের গেমিং কনটেন্ট এক জায়গায়।</p>
+    <div class="grid">
+      <article class="card"><div class="visual">🔥</div><div class="card-body"><h3>Free Fire</h3><p>Free Fire gameplay, highlights এবং funny moments।</p></div></article>
+      <article class="card"><div class="visual">⚔️</div><div class="card-body"><h3>Challenges</h3><p>দারুণ সব challenge, custom match ও gaming action।</p></div></article>
+      <article class="card"><div class="visual">🎯</div><div class="card-body"><h3>More Games</h3><p>নতুন গেম ও মজার gaming content-এর আপডেট।</p></div></article>
+    </div>
+  </section>
+
+  <section id="videos"><h2 class="section-title">🎬 Videos & Live</h2><p class="section-sub">নতুন ভিডিও দেখতে বা লাইভ আপডেট পেতে YouTube চ্যানেলে যাও।</p>
+    <div class="banner"><div><h2>Watch Mahfuz vai yt</h2><p>Latest Shorts, gaming videos এবং live stream updates।</p></div><a class="btn primary" href="https://youtube.com/@mahfuzvaiyt0292?si=5QDyTgObi5yFPGgs" target="_blank" rel="noopener">WATCH ON YOUTUBE ↗</a></div>
+  </section>
+
+  <section id="tournaments"><h2 class="section-title">🏆 Tournaments & Updates</h2><p class="section-sub">Tournament বা custom match-এর ঘোষণা এখানে দেওয়া হবে।</p>
+    <div class="grid">
+      <article class="card"><div class="visual">🏆</div><div class="card-body"><h3>Upcoming Events</h3><p>পরবর্তী gaming event-এর তথ্য এখানে প্রকাশ করা হবে।</p></div></article>
+      <article class="card"><div class="visual">📢</div><div class="card-body"><h3>Announcements</h3><p>নতুন ভিডিও, লাইভ ও চ্যানেলের গুরুত্বপূর্ণ ঘোষণা।</p></div></article>
+      <article class="card"><div class="visual">📰</div><div class="card-body"><h3>Gaming News</h3><p>গেমিং দুনিয়ার খবর ও আপডেট।</p></div></article>
+    </div>
+  </section>
+
+  <section id="about"><h2 class="section-title">👤 About Mahfuz</h2><p class="section-sub">আমি Mahfuz। Gaming content, funny moments এবং gaming community নিয়ে এই ওয়েবসাইট। নতুন কনটেন্টের জন্য আমার সোশ্যাল প্রোফাইলগুলো ফলো করো।</p>
+    <div class="socials">
+      <a class="social" href="https://youtube.com/@mahfuzvaiyt0292?si=5QDyTgObi5yFPGgs" target="_blank" rel="noopener">▶ YouTube</a>
+      <a class="social" href="https://www.tiktok.com/@mahfuzvaiyt0292?_r=1&_t=ZS-9CC581YQrdU" target="_blank" rel="noopener">♪ TikTok</a>
+      <a class="social" href="https://t.me/mahfuz0292" target="_blank" rel="noopener">✈ Telegram</a>
+    </div>
+  </section>
+
+  <section id="support"><div class="support"><div><h2 class="section-title">🛟 Support & Contact</h2><p>ওয়েবসাইট, ভিডিও বা অন্য কোনো বিষয়ে সমস্যা হলে Telegram-এ সরাসরি মেসেজ করো।<br>Telegram: @mahfuz0292</p></div><a class="support-btn" href="https://t.me/mahfuz0292" target="_blank" rel="noopener">MESSAGE ON TELEGRAM ↗</a></div></section>
+</main>
+<footer><div class="container">© <span id="year"></span> Mahfuz Gaming Hub · Mahfuz vai yt<br>Made for gaming fans ❤️</div></footer>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+const menuBtn=document.getElementById('menuBtn'), navLinks=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+</script>
+</body>
+</html>
